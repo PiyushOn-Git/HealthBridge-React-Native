@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Anjali Rao, MD",
+    "specialization": "Cardiology & Internal Medicine",
+    "rating": 4.9,
+    "distance": "1.2 km",
+    "network": "In-Network",
+    "slot": "Available this Friday at 10:30 AM",
+    "image": "https://randomuser.me/api/portraits/women/65.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Dr. Marcus Thorne, DO",
+    "specialization": "Physical Therapy",
+    "rating": 4.8,
+    "distance": "2.4 km",
+    "network": "In-Network",
+    "slot": "Available this Monday at 09:00 AM",
+    "image": "https://randomuser.me/api/portraits/men/32.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Dr. Elena Petrova, MD",
+    "specialization": "Dermatology Specialist",
+    "rating": 5.0,
+    "distance": "0.8 km",
+    "network": "Out-of-Network",
+    "slot": "Available this Friday at 02:30 PM",
+    "image": "https://randomuser.me/api/portraits/women/48.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Dr. James Wilson, MD",
+    "specialization": "Neurology Specialist",
+    "rating": 4.7,
+    "distance": "4.1 km",
+    "network": "In-Network",
+    "slot": "Available this Friday at 11:15 AM",
+    "image": "https://randomuser.me/api/portraits/men/52.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Dr. Sarah Chen, MD",
+    "specialization": "Pediatrician",
+    "rating": 4.9,
+    "distance": "3.5 km",
+    "network": "In-Network",
+    "slot": "Available this Friday at 04:00 PM",
+    "image": "https://randomuser.me/api/portraits/women/20.jpg"
+  }
+]
